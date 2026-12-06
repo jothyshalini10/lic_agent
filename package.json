@@ -1,0 +1,13 @@
+{
+  "name": "lic-agent-portal",
+  "version": "1.0.0",
+  "description": "A professional, frontend-only educational insurance agent CRM built with HTML, CSS, vanilla JavaScript, LocalStorage, Chart.js, Font Awesome, and Google Fonts.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
